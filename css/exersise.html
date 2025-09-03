@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h2>which animal is the largest</h2>
+    <div class="answer-buttons"></div>
+
+    <!-- <div class="answer-buttons"></div> -->
+
+    <script>
+      let answerButtons = document.querySelector(".answer-buttons");
+      var button = [];
+      for (let i = 0; i < 4; i++) {
+        button.push(document.createElement("button"));
+        answerButtons.appendChild(button[i]);
+        button[0].innerHTML = "yousaf";
+        button[1].innerHTML = "younas";
+        button[2].innerHTML = "ahmad";
+        button[3].innerHTML = "shakor";
+      }
+
+      // const answers = [
+      //   { text: "blue whale", correct: true },
+      //   { text: "lion", correct: false },
+      // ];
+
+      // let answerButtons = document.querySelector(".answer-buttons");
+
+      // answers.forEach((answer) => {
+      //   let button = document.createElement("button");
+      //   button.innerHTML = answer.text;
+
+      //   if (answer.correct) {
+      //     button.dataset.correct = "true";
+      //   }
+
+      //   button.addEventListener("click", function () {
+      //     if (button.dataset.correct === "true") {
+      //       alert("you selected right answer");
+      //     } else {
+      //       alert("you selected wrong answer");
+      //     }
+      //   });
+
+      //   answerButtons.appendChild(button);
+      // });
+    </script>
+  </body>
+</html>
